@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "111788102244",
+    "project_id": "polylingo-30a81",
+    "storage_bucket": "polylingo-30a81.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:111788102244:android:4e92e68c68ea5058018571",
+        "android_client_info": {
+          "package_name": "com.polylingo.polylingo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDow6BtfL5NBN4xz-VcQnMRrESj0dAQlOQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
